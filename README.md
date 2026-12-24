@@ -7,6 +7,8 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/meet-shubhamkr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/MortalShubham"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:shubhamkumar943150@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/ImmortalShubham?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
   <a href="https://github.com/ImmortalShubham/Loan-Default-Risk-Prediction"><img src="https://img.shields.io/badge/Loan%20Risk%20Project-0F766E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Loan Risk Project" /></a>
@@ -66,11 +68,12 @@ I am a B.Tech Computer Science and Engineering student. I build machine learning
 
 ## 🤝 Let's connect
 
-I am open to internships, collaborations and data projects. The fastest way to reach me is email.
+I am open to internships, collaborations and data projects. Connect with me on LinkedIn or send me an email.
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/meet-shubhamkr/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://x.com/MortalShubham"><img src="https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" /></a>
   <a href="mailto:shubhamkumar943150@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>
-  <a href="https://github.com/ImmortalShubham"><img src="https://img.shields.io/badge/Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 </p>
 
 <p align="center"><sub>Thanks for stopping by. ⭐ Explore my repositories and reach out if you would like to work together.</sub></p>
