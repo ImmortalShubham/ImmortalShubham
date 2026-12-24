@@ -1,55 +1,76 @@
-# Hi, I'm Shubham Kumar 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ImmortalShubham/ImmortalShubham/main/banner.svg" alt="Shubham Kumar - B.Tech CSE, Machine Learning and Data Analytics" width="100%" />
+</p>
 
-**B.Tech Computer Science and Engineering · Machine Learning & Data Analytics**
+<p align="center">
+  <em>I turn raw data into clear, useful decisions.</em>
+</p>
 
-I build data-driven projects that turn raw data into clear, useful decisions. I like clean data, honest evaluation and results that are easy to explain.
-
----
-
-## About me
-
-- 🎓 B.Tech in Computer Science and Engineering
-- 🔍 Interested in machine learning, predictive analytics and data visualization
-- 🛠️ I work mostly in Python with pandas, scikit-learn and Jupyter
-- 📚 Currently learning model explainability, fairness in credit models and deployment
-- 📫 Reach me at **shubhamkumar943150@gmail.com**
-
-## Tech stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## Featured projects
-
-### 🏦 [Loan Default Risk Prediction](https://github.com/ImmortalShubham/Loan-Default-Risk-Prediction)
-
-Supervised machine learning project that compares five classifiers on the Credit Risk Dataset (32,581 loan records).
-
-- Full pipeline: cleaning, EDA, encoding, scaling, training and evaluation
-- **Random Forest** selected as the best model: **93.38% accuracy**, **0.827 F1-score** on the default class
-- Clear focus on leakage control and on recall for the default class
-
-`Python` · `scikit-learn` · `pandas` · `Jupyter Notebook`
-
-### 🏏 [IPL Intelligence Engine](https://github.com/ImmortalShubham/IPL-Intelligence-Engine)
-
-Data analysis and machine learning project on Indian Premier League data, with an interactive website.
-
-- Explores team, player and match patterns
-- Combines analysis with a user-facing web interface
-
-`Python` · `Data Analysis` · `Machine Learning` · `Web`
-
-## GitHub stats
-
-![Shubham's GitHub stats](https://github-readme-stats.vercel.app/api?username=ImmortalShubham&show_icons=true&hide_title=false&theme=default)
+<p align="center">
+  <a href="mailto:shubhamkumar943150@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/ImmortalShubham?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="https://github.com/ImmortalShubham/Loan-Default-Risk-Prediction"><img src="https://img.shields.io/badge/Loan%20Risk%20Project-0F766E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Loan Risk Project" /></a>
+  <a href="https://github.com/ImmortalShubham/IPL-Intelligence-Engine"><img src="https://img.shields.io/badge/IPL%20Engine-4338CA?style=for-the-badge&logo=python&logoColor=white" alt="IPL Intelligence Engine" /></a>
+</p>
 
 ---
 
-⭐ Feel free to explore my repositories and reach out if you would like to collaborate.
+## 👋 About me
+
+I am a B.Tech Computer Science and Engineering student. I build machine learning and data analytics projects in Python. I like clean data, honest evaluation and results that are easy to explain.
+
+- 🎓 **Education:** B.Tech, Computer Science and Engineering
+- 🔍 **Focus:** Machine learning, predictive analytics, data visualization
+- 🧪 **Best project:** Loan Default Risk Prediction — 93.38% accuracy with Random Forest
+- 📚 **Learning now:** Model explainability, fairness in credit models, deployment
+
+---
+
+## 🛠️ Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
+
+---
+
+## 🚀 Featured projects
+
+| 🏦 **Loan Default Risk Prediction** | 🏏 **IPL Intelligence Engine** |
+|:---:|:---:|
+| <p align="center">Compares five classifiers on the Credit Risk Dataset (32,581 loan records).<br/>Best model: **Random Forest** with **93.38% accuracy** and **0.827 F1**.<br/>Full pipeline: cleaning, EDA, encoding, scaling, training and evaluation.</p> | <p align="center">Data analysis and machine learning on Indian Premier League data.<br/>Explores team, player and match patterns.<br/>Comes with an interactive website. **18 stars on GitHub.**</p> |
+| <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /></p> | <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Data%20Analysis-0F766E?style=flat-square&logo=pandas&logoColor=white" alt="Data Analysis" /> <img src="https://img.shields.io/badge/Web-4338CA?style=flat-square&logo=html5&logoColor=white" alt="Web" /></p> |
+| <p align="center"><a href="https://github.com/ImmortalShubham/Loan-Default-Risk-Prediction"><b>View repository →</b></a></p> | <p align="center"><a href="https://github.com/ImmortalShubham/IPL-Intelligence-Engine"><b>View repository →</b></a></p> |
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ImmortalShubham&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ImmortalShubham&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ImmortalShubham&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+## 🤝 Let's connect
+
+I am open to internships, collaborations and data projects. The fastest way to reach me is email.
+
+<p align="center">
+  <a href="mailto:shubhamkumar943150@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>
+  <a href="https://github.com/ImmortalShubham"><img src="https://img.shields.io/badge/Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+</p>
+
+<p align="center"><sub>Thanks for stopping by. ⭐ Explore my repositories and reach out if you would like to work together.</sub></p>
