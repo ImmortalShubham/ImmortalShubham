@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://shubham-portfolio-8c2yyy.freebuff.site/Shubham-Kumar-CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-2457E6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV" /></a>
-  <a href="https://shubham-portfolio-8c2yyy.freebuff.site"><img src="https://img.shields.io/badge/Portfolio-0B1B3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://immortalshubhamportfolio-zf0q4e.freebuff.site/Shubham-Kumar-CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-2457E6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV" /></a>
+  <a href="https://immortalshubhamportfolio-zf0q4e.freebuff.site"><img src="https://img.shields.io/badge/Portfolio-0B1B3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/meet-shubhamkr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/MortalShubham"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:shubhamkumar943150@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -28,7 +28,7 @@ I am a third-year B.Tech Computer Science and Engineering (**Data Science**) stu
 - 📜 **Certificates:** 2 Oracle, 1 Microsoft (Power BI for Beginners)
 - 💼 **Training:** CipherSchools Technical Training Program (Java 17, Swing, Maven) — scored 9/10
 - 🏆 **Achievements:** LeetCode 50 Days Badge · Top 10 at Hack-a-Throne 1.0 (AIESEC Jalandhar × GeeksforGeeks)
-- 📄 **CV:** [Download my CV (PDF)](https://shubham-portfolio-8c2yyy.freebuff.site/Shubham-Kumar-CV.pdf)
+- 📄 **CV:** [Download my CV (PDF)](https://immortalshubhamportfolio-zf0q4e.freebuff.site/Shubham-Kumar-CV.pdf)
 
 ---
 
@@ -96,8 +96,8 @@ I am a third-year B.Tech Computer Science and Engineering (**Data Science**) stu
 I am open to internships, collaborations and data projects. Connect with me on LinkedIn or send me an email.
 
 <p align="center">
-  <a href="https://shubham-portfolio-8c2yyy.freebuff.site/Shubham-Kumar-CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-2457E6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV" /></a>
-  <a href="https://shubham-portfolio-8c2yyy.freebuff.site"><img src="https://img.shields.io/badge/Visit%20my%20portfolio-0B1B3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" /></a>
+  <a href="https://immortalshubhamportfolio-zf0q4e.freebuff.site/Shubham-Kumar-CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-2457E6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV" /></a>
+  <a href="https://immortalshubhamportfolio-zf0q4e.freebuff.site"><img src="https://img.shields.io/badge/Visit%20my%20portfolio-0B1B3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" /></a>
   <a href="https://www.linkedin.com/in/meet-shubhamkr/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://x.com/MortalShubham"><img src="https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" /></a>
   <a href="mailto:shubhamkumar943150@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>
