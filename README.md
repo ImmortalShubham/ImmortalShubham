@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <em>Beyond Your Thinking.</em>
+  <b>Beyond Your Thinking</b>
 </p>
 
 <p align="center">
