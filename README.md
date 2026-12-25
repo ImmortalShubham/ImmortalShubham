@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <em>I turn raw data into clear, useful decisions.</em>
+  <em>Beyond Your Thinking.</em>
 </p>
 
 <p align="center">
